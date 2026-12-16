@@ -12,6 +12,25 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const metadata: Metadata = {
+  metadataBase: new URL("https://trustrestorewallet.vercel.app/"),
+  title: "Trust Wallet Help",
+  description: "Secure wallet support and guidance",
+  openGraph: {
+    title: "Trust Wallet Help",
+    description: "Secure wallet support and guidance",
+    url: "https://trustrestorewallet.vercel.app/",
+    siteName: "Trust Wallet Help",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 512,
+        height: 512,
+        alt: "Trust Wallet Help - Secure wallet support and guidance",
+      },
+    ]
+  }
+}
 
 export default function RootLayout({
   children,
